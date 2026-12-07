@@ -6,11 +6,11 @@
 
 <div align="center">
   <img src="assets/generated/activity-1a18402bb9d21e497b4c6045.svg" width="100%" alt="GitHub activity: 2 public repos, 0 followers, 2 public non-fork repo stars, 24 contributions" />
-  <img src="assets/generated/languages-17882d1051f5a95197f99c80.svg" width="100%" alt="Shell 53.6%, Lua 23.9%, Python 22.5%" />
+  <img src="assets/generated/languages-74faca6fe47bb92dc29c8752.svg" width="100%" alt="Shell 41.4%, Python 39.8%, Lua 15.9%, C++ 1.6%, QML 1.3%" />
   <img src="assets/generated/contributions-df255aea5125eaaf28aec67b.svg" width="100%" alt="24 contributions across 366 calendar days, 2025-12-07 to 2026-12-07" />
 </div>
 
-_Last data change: 2026-12-07 00:05 UTC_
+_Last data change: 2026-12-07 21:44 UTC_
 
 <!-- GITHUB-DATA:END -->
 
