@@ -5,12 +5,12 @@
 <!-- GITHUB-DATA:START -->
 
 <div align="center">
-  <img src="assets/generated/activity-24cceb060101317d2ce5132f.svg" width="100%" alt="GitHub activity: 2 public repos, 0 followers, 3 public non-fork repo stars, 44 contributions" />
-  <img src="assets/generated/languages-f88bdeca9965a0ae019075a2.svg" width="100%" alt="Python 36.0%, Shell 31.4%, C++ 19.6%, Lua 12.1%, QML 0.9%" />
-  <img src="assets/generated/contributions-e2fb9206d77757ca317d70b2.svg" width="100%" alt="44 contributions across 365 calendar days, 2025-12-28 to 2026-12-27" />
+  <img src="assets/generated/activity-80e7000bfe4cee0ef357b01e.svg" width="100%" alt="GitHub activity: 2 public repos, 0 followers, 3 public non-fork repo stars, 53 contributions" />
+  <img src="assets/generated/languages-5042ebd8909a3441802c4923.svg" width="100%" alt="Python 39.3%, Shell 30.4%, C++ 18.2%, Lua 11.3%, QML 0.8%" />
+  <img src="assets/generated/contributions-6664795c51abd5ae8c9ba7dd.svg" width="100%" alt="53 contributions across 365 calendar days, 2025-12-28 to 2026-12-27" />
 </div>
 
-_Last data change: 2026-12-27 10:02 UTC_
+_Last data change: 2026-12-27 16:54 UTC_
 
 <!-- GITHUB-DATA:END -->
 
